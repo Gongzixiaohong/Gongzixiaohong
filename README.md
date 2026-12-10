@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | [business-site](../business-site) | 门店官网模板 + 经营后台，纯前端零依赖，[在线预览](https://gongzixiaohong.github.io/business-site/) | HTML / CSS / JavaScript |
 | [excel-report](../excel-report) | 脏表清洗 + 自动生成经营日报，3 秒出结果，[看示例报表](https://gongzixiaohong.github.io/excel-report/output/经营日报.html) | Python / pandas / openpyxl |
-| [kb-qa](../kb-qa) | 文档知识库问答，回答带出处，没配 Key 也能用 | Python 标准库 / TF-IDF / LLM API |
+| [kb-qa](../kb-qa) | 文档知识库问答，回答带出处，没配 Key 也能用，[看页面](https://gongzixiaohong.github.io/kb-qa/) | Python 标准库 / TF-IDF / LLM API |
 
 ---
 
